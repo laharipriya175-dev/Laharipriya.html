@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>T. Lahari Priya | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="background" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="brand">
+        <span class="logo-circle">LP</span>
+        <span class="brand-text">T. Lahari Priya</span>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="site-nav" role="navigation">
+        <ul>
+          <li><button class="nav-link" data-slide="0">Home</button></li>
+          <li><button class="nav-link" data-slide="1">About Me</button></li>
+          <li><button class="nav-link" data-slide="2">Skills</button></li>
+          <li><button class="nav-link" data-slide="3">Education</button></li>
+          <li><button class="nav-link" data-slide="4">Projects</button></li>
+          <li><button class="nav-link" data-slide="5">Achievements</button></li>
+          <li><button class="nav-link" data-slide="6">Hobbies</button></li>
+          <li><button class="nav-link" data-slide="7">Contact</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="slides" id="slides" aria-live="polite">
+      <section class="slide hero" data-title="Home" aria-label="Home">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1 class="title-large">My Portfolio</h1>
+            <p class="tagline subtitle">
+              <span id="typed"></span>
+              <span class="cursor" aria-hidden="true">|</span>
+            </p>
+          </div>
+        </div>
+        <button class="btn primary next-cta" data-next>Next ↓</button>
+      </section>
+
+      <section class="slide" data-title="About Me" aria-label="About Me">
+        <div class="container">
+          <h2>About Me</h2>
+          <div class="about-grid">
+            <div class="about-left">
+              <img src="profile.jpg" alt="Profile Picture" class="profile-pic" />
+            </div>
+            <div class="about-right">
+              <p>
+                I’m T. Lahari Priya, a hardworking engineering graduate pursuing B.Tech in Electronics and Communication Engineering (2022–2026). I completed coding skills on W3Schools and internships in VLSI & IoT from Skill Dzire. I aim to contribute to organizational growth with my technical and interpersonal skills.
+              </p>
+            </div>
+          </div>
+        </div>
+        <button class="btn primary next-cta" data-next>Next ↓</button>
+      </section>
+
+      <section class="slide" data-title="Skills" aria-label="Skills">
+        <div class="container">
+          <h2>My Skills</h2>
+          <div class="skill-grid">
+            <button class="skill-btn">Python</button>
+            <button class="skill-btn">Java</button>
+            <button class="skill-btn">SQL</button>
+            <button class="skill-btn">HTML</button>
+            <button class="skill-btn">CSS</button>
+            <button class="skill-btn">JavaScript</button>
+            <button class="skill-btn">Digital Communication</button>
+            <button class="skill-btn">VLSI</button>
+            <button class="skill-btn">IoT</button>
+          </div>
+          <p class="muted">VLSI & IoT internships completed at Skill Dzire.</p>
+        </div>
+        <button class="btn primary next-cta" data-next>Next ↓</button>
+      </section>
+
+      <section class="slide" data-title="Education" aria-label="Education">
+        <div class="container">
+          <h2>Education</h2>
+          <ul class="timeline">
+            <li>
+              <h3>B.Tech in Electronics and Communication Engineering – SJCET (JNTUA)</h3>
+              <span class="time">2022–2026</span>
+            </li>
+            <li>
+              <h3>Intermediate (MPC) – Narayana Junior College</h3>
+              <span class="time">2020–2022</span>
+            </li>
+            <li>
+              <h3>Schooling – Good Shepherd English Medium High School</h3>
+              <span class="time">Passed out 2020</span>
+            </li>
+          </ul>
+        </div>
+        <button class="btn primary next-cta" data-next>Next ↓</button>
+      </section>
+
+      <section class="slide" data-title="My Project" aria-label="My Project">
+        <div class="container">
+          <h2>My Project</h2>
+          <div class="card neon project-card">
+            <p><strong>Smart Irrigation using Arduino Uno</strong> – Developed during 3rd year under faculty guidance.</p>
+          </div>
+        </div>
+        <button class="btn primary next-cta" data-next>Next ↓</button>
+      </section>
+
+      <section class="slide" data-title="Achievements" aria-label="Achievements">
+        <div class="container">
+          <h2>My Achievements</h2>
+          <div class="achievements-grid">
+            <div class="card neon achieve" data-reveal>
+              <div class="achieve-icon">🏆</div>
+              <div class="achieve-text">Won prizes in sports</div>
+            </div>
+            <div class="card neon achieve" data-reveal>
+              <div class="achieve-icon">🥇</div>
+              <div class="achieve-text">Received certifications for project work</div>
+            </div>
+            <div class="card neon achieve" data-reveal>
+              <div class="achieve-icon">✍️</div>
+              <div class="achieve-text">Participated in essay competitions and won prizes</div>
+            </div>
+          </div>
+        </div>
+        <button class="btn primary next-cta" data-next>Next ↓</button>
+      </section>
+
+      <section class="slide" data-title="Hobbies" aria-label="Hobbies">
+        <div class="container">
+          <h2>Hobbies & Interests</h2>
+          <div class="hobby-grid">
+            <button class="skill-btn">Cooking</button>
+            <button class="skill-btn">Watching TV</button>
+            <button class="skill-btn">Learning new things</button>
+            <button class="skill-btn">Human Interactions</button>
+          </div>
+        </div>
+        <button class="btn primary next-cta" data-next>Next ↓</button>
+      </section>
+
+      <section class="slide" data-title="Contact" aria-label="Contact">
+        <div class="container">
+          <h2>Contact</h2>
+          <div class="contact-grid">
+            <div>
+              <p class="contact-line"><span class="icon icon-animate">📞</span> <strong>Phone:</strong> <a href="tel:+918341408309">+91 8341408309</a></p>
+              <p class="contact-line"><span class="icon icon-animate">📧</span> <strong>Email:</strong> <a href="mailto:laharipriya175@gmail.com">laharipriya175@gmail.com</a></p>
+              <p class="contact-line"><span class="icon icon-animate">📍</span> <strong>Address:</strong> Yemmiganur, Kurnool (Dist), Andhra Pradesh</p>
+              <p class="contact-line"><span class="icon icon-animate">🔗</span> <strong>LinkedIn:</strong> <a class="btn link-glow" href="https://www.linkedin.com/in/thadilaharipriya/" target="_blank" rel="noopener">Visit My LinkedIn</a></p>
+            </div>
+            <form class="contact-form" action="#" onsubmit="return false;">
+              <input type="text" placeholder="Your Name" required />
+              <input type="email" placeholder="Your Email" required />
+              <textarea rows="4" placeholder="Your Message" required></textarea>
+              <button class="btn primary" type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <button class="arrow left" aria-label="Previous slide" data-prev>‹</button>
+    <button class="arrow right" aria-label="Next slide" data-next>›</button>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> T. Lahari Priya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
